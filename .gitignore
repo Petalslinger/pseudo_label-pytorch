@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- 数据集（体积大，可重新生成，不入库）----
+# 原始 CIFAR-10 batches 与解包出的 png、内存缓存
+data-local/raw/
+data-local/cache/
+data-local/images/cifar/cifar10/by-image/*/*
+!data-local/images/cifar/cifar10/by-image/*/.keep
+data-local/workdir/
+
+# ---- 训练产物 ----
+resnet18/output/runs/
+resnet18/output/ckpt_*/
+resnet18/output/logs/
+resnet18/output/eval/
+resnet18/output/figs/
+resnet18/output/dist/
+resnet18/output/*.docx
+resnet18/output/report_data.json
+lenet/output/
+
+# ---- 临时文件 ----
+*.log
+# 但 archive/ 里的示例日志属于留档内容，保留
+!archive/**/*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

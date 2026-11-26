@@ -1,0 +1,19 @@
+# CIFAR-10 半监督实验（Pseudo-Label）依赖
+# 安装：pip install -r resnet18/scripts/requirements.txt
+#
+# GPU 版 torch 建议单独装，别让 pip 拉到 CPU 版：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+numpy>=1.20
+torch>=1.10
+torchvision>=0.11
+tensorboardX>=2.0
+matplotlib>=3.3
+pillow>=8.0
+
+# 可选：只有想直接开 tensorboard 网页时才需要。
+# 没装也能跑，make_figures.py 会自己解析事件文件出图。
+tensorboard>=2.0
+
+# 可选：build_report.py / inspect_tpl.py 生成 Word 实验报告才需要。
+python-docx>=0.8
