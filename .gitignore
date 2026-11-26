@@ -33,6 +33,10 @@ resnet18/output/*.docx
 resnet18/output/report_data.json
 lenet/output/
 
+# ---- 报告生成脚本（本地自用，不入库）----
+resnet18/scripts/build_report.py
+resnet18/scripts/inspect_tpl.py
+
 # ---- 临时文件 ----
 *.log
 # 但 archive/ 里的示例日志属于留档内容，保留
